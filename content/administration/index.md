@@ -8,7 +8,11 @@ Open **Administration → Editor toolbar** to customize plugin contributions glo
 
 Overrides use stable plugin and contribution IDs, so they survive plugin upgrades. Disabled, removed, or renamed contributions are ignored without breaking the editor; an override is retained so it can apply again if the same stable contribution returns.
 
-The administration area is available only to `admin` users. It covers application configuration, branding, plugins, users, groups, page inventory, navigation icons, reusable content, tags, tokens, imports/exports, media cleanup, documentation health, audit history, and the recycle bin.
+The administration area is available only to `admin` users. It covers application configuration, branding, plugins, users, groups, page inventory, navigation icons and order, reusable content, tags, tokens, imports/exports, media cleanup, documentation health, audit history, and the recycle bin.
+
+## Navigation
+
+Use **Administration → Navigation** to move pages and synthetic folders up or down within their parent. **Reset siblings** restores the default order for that group. See [Navigation](navigation.md) for details.
 
 ## User profiles and external identities
 

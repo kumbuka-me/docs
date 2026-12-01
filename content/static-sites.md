@@ -78,6 +78,10 @@ icon = "github-simple"
 description = "v2.4.1"
 hover_effect = "lift"
 hover_text = "{{label}} | {{description}}"
+
+[navigation]
+"/" = ["getting-started", "installation", "configuration"]
+"installation" = ["docker", "binary"]
 ```
 
 `site_url` sets the public URL prefix used in generated links. When set, it must be a clean absolute HTTP(S) URL without credentials, a query string, or a fragment. Set it correctly when the site is hosted below a path, such as a GitHub Pages project site. A build that publishes browser-module plugins requires `site_url` because the generated sandbox frames need the site's absolute origin for their content-security policy; builds without browser modules may leave it empty.
@@ -85,6 +89,22 @@ hover_text = "{{label}} | {{description}}"
 `footer` is optional plain text rendered below generated pages. HTML is escaped rather than interpreted. Omit it or set it to an empty string to render no footer.
 
 `navigation_style` accepts `sidebar`, `topbar`, or `tree`. `navigation_density` accepts `comfortable` or `compact`. `sidebar_width` must be between 220 and 420 pixels.
+
+### Navigation order
+
+Navigation is derived from the Markdown paths. Folders come before pages and siblings are sorted by title unless you override their order in the same site configuration file:
+
+```toml
+[navigation]
+"/" = ["getting-started", "installation", "configuration", "api"]
+"installation" = ["docker", "kubernetes", "binary"]
+```
+
+Each key identifies a parent path relative to `source_dir`; `"/"` means the site root. Values are **direct child names** (path segments), not full paths, and can represent pages or folders synthesized from nested Markdown files. Move an item within the array to reorder it—there are no numeric positions to renumber. You can omit children, which then follow in the default folder-first, alphabetical order. Nested folders have their own arrays.
+
+The CLI validates canonical paths, duplicate names, and references to missing children when building. The resulting order is applied consistently to page navigation, search, the 404 page, and plugin navigation built from the same tree. The preview watcher rebuilds automatically when `site.toml` changes.
+
+Database-backed wikis configure their own order in **Administration → Navigation**; static sites do not read the wiki's database and need no additional navigation file.
 
 `robots` accepts:
 

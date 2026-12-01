@@ -20,3 +20,16 @@ url = "https://github.com/kumbuka-me/kumbuka"
 icon = "github-simple"
 description = "GitHub"
 hover_text = "{{label}} | {{description}}"
+
+# Explicit sibling order; unlisted entries use the default folder-first, title order.
+[navigation]
+"/" = ["getting-started", "installation", "configuration", "authentication", "content", "knowledge", "collaboration", "user", "administration", "extensions", "api", "static-sites", "themes", "development"]
+"installation" = ["docker", "kubernetes", "binary"]
+"authentication" = ["local", "trusted-proxy", "oidc"]
+"content" = ["editor", "markdown", "tables", "media", "lifecycle", "organization"]
+"knowledge" = ["search", "links-graph", "snippets-templates", "page-reports"]
+"collaboration" = ["groups", "discussions-notifications", "review-approvals", "page-watches"]
+"user" = ["dashboard", "settings"]
+"administration" = ["navigation", "page-access", "plugins", "documentation-health", "import-export", "git-mirror", "branding", "webhooks", "audit-recycle-bin"]
+"development" = ["architecture", "performance", "plugins"]
+"development/plugins" = ["getting-started", "sdk", "manifest", "capabilities", "browser-modules", "package-format", "wire-protocol"]

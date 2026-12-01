@@ -10,6 +10,12 @@ platform/kubernetes/ingress
 
 A path segment can exist as a synthetic navigation folder even when no page exists at that exact path. Administrators can assign icons to navigation paths.
 
+## Navigation order
+
+Administrators can reorder sibling pages and synthetic folders under **Administration → Navigation** using the Up/Down buttons. Custom ordering affects navigation without changing page paths. **Reset siblings** restores the default folder-first, case-insensitive title order for that parent. See [Navigation administration](../administration/navigation.md).
+
+For standalone static sites, use ordered child-name arrays in `site.toml` instead of numeric positions; see [Static sites](../static-sites.md#navigation-order).
+
 ## Tags
 
 Tags provide a cross-cutting taxonomy and are searchable with `tag:` filters. The administrator tag view shows usage counts and can delete tags.

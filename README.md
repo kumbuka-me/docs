@@ -10,7 +10,7 @@ Build the static documentation site:
 make build
 ```
 
-The generated site is written to `site/`.
+The generated site is written to `site/`. Its sidebar order is configured with ordered child-name arrays under `[navigation]` in `site.toml`; change array order without maintaining numeric positions. The build requires a CLI release supporting that configuration.
 
 ## Preview locally
 
@@ -22,7 +22,7 @@ make serve
 
 The site opens automatically in your browser. The CLI watches Markdown, site configuration, assets, and plugin dependencies; when an input changes, it rebuilds the site and reloads the browser. A failed rebuild leaves the last successful site available. Stop the preview with `Ctrl+C`.
 
-`make serve` uses the pinned `kumbuka-cli` release (v0.14.0 or newer) and a checkout-specific local port. It does not require Python, a Kumbuka server, or PostgreSQL. To run the preview command directly, use:
+`make serve` uses the `kumbuka-cli` release pinned by `KUMBUKA_CLI_VERSION` in the Makefile and a checkout-specific local port. It does not require Python, a Kumbuka server, or PostgreSQL. To run the preview command directly, use:
 
 ```sh
 kumbuka-cli serve --config site.toml --listen-address 127.0.0.1:8000
