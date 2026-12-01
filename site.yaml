@@ -1,0 +1,80 @@
+---
+site_name: Kumbuka
+site_url: https://kumbuka.me/
+source_dir: content
+output_dir: site
+theme: Light
+language: en
+navigation_style: sidebar
+navigation_density: comfortable
+expand_content_when_hidden: true
+sidebar_width: 280
+robots: allow
+
+logo: assets/kumbuka.svg
+favicon: assets/favicon.svg
+assets_dir: assets
+
+external_links:
+  - label: Repository
+    url: https://github.com/kumbuka-me/kumbuka
+    icon: github-simple
+    description: GitHub
+    hover_text: "{{label}} | {{description}}"
+
+nav:
+  - Getting Started: getting-started.md
+  - Installation:
+      - Docker: installation/docker.md
+      - Kubernetes: installation/kubernetes.md
+      - Binary: installation/binary.md
+  - Configuration: configuration.md
+  - Authentication:
+      - Local: authentication/local.md
+      - Trusted Proxy: authentication/trusted-proxy.md
+      - OIDC: authentication/oidc.md
+  - Content:
+      - Editor: content/editor.md
+      - Markdown: content/markdown.md
+      - Tables: content/tables.md
+      - Media: content/media.md
+      - Lifecycle: content/lifecycle.md
+      - Organization: content/organization.md
+  - Knowledge:
+      - Search: knowledge/search.md
+      - Links & Graph: knowledge/links-graph.md
+      - Snippets & Templates: knowledge/snippets-templates.md
+      - Page Reports: knowledge/page-reports.md
+  - Collaboration:
+      - Groups: collaboration/groups.md
+      - Discussions & Notifications: collaboration/discussions-notifications.md
+      - Review & Approvals: collaboration/review-approvals.md
+      - Page Watches: collaboration/page-watches.md
+  - User:
+      - Dashboard: user/dashboard.md
+      - Settings: user/settings.md
+  - Administration:
+      - Navigation: administration/navigation.md
+      - Page Access: administration/page-access.md
+      - Plugins: administration/plugins.md
+      - Documentation Health: administration/documentation-health.md
+      - Import & Export: administration/import-export.md
+      - Git Mirror: administration/git-mirror.md
+      - Branding: administration/branding.md
+      - Webhooks: administration/webhooks.md
+      - Audit & Recycle Bin: administration/audit-recycle-bin.md
+  - Extensions: extensions.md
+  - API: api.md
+  - Static Sites: static-sites.md
+  - Themes: themes.md
+  - Development:
+      - Architecture: development/architecture.md
+      - Performance: development/performance.md
+      - Plugins:
+          - Getting Started: development/plugins/getting-started.md
+          - SDK: development/plugins/sdk.md
+          - Manifest: development/plugins/manifest.md
+          - Capabilities: development/plugins/capabilities.md
+          - Browser Modules: development/plugins/browser-modules.md
+          - Package Format: development/plugins/package-format.md
+          - Wire Protocol: development/plugins/wire-protocol.md
