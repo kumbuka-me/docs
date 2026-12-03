@@ -12,7 +12,7 @@ KUMBUKA_CLI_VERSION ?= v0.21.2
 DEV_TOOLS_VERSION ?= v0.9.0
 
 # renovate: datasource=npm depName=prettier
-PRETTIER_VERSION ?= 3.10.1
+PRETTIER_VERSION ?= 3.10.2
 
 ## Shared development tools
 
