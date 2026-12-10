@@ -7,7 +7,7 @@ Render read-only interactive OpenAPI references with Scalar.
 ![OpenAPI preview](/assets/plugins/openapi/preview.png)
 
 - Plugin ID: `me.kumbuka.openapi`
-- Source version: `0.1.0`
+- Source version: `0.1.1`
 - Permissions: `browser:render`
 
 [Source](https://github.com/kumbuka-me/plugins/tree/main/openapi) · [Releases](https://github.com/kumbuka-me/plugins/releases?q=openapi%2Fv) · [Installation](../administration/plugins.md)
