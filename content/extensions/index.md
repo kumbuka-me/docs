@@ -96,6 +96,12 @@ Configure indentation for Markdown numbered lists.
 
 ![Numbered Lists preview](/assets/plugins/numbered-lists/preview.png)
 
+## [OpenAPI](openapi.md)
+
+Render read-only interactive OpenAPI references with Scalar.
+
+![OpenAPI preview](/assets/plugins/openapi/preview.png)
+
 ## [Page Report](page-report.md)
 
 Build filtered page reports from Kumbuka content.
